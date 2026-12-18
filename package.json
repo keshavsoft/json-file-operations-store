@@ -1,0 +1,30 @@
+{
+  "name": "json-file-operations-store",
+  "version": "1.0.0",
+  "description": "Clean class wrapper unifying json-file-operations read, create, update, and delete for Hono/Node apps.",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./v1": "./src/v1/index.js"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test \"test/**/*.test.js\""
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "json-file-operations-create": "file:../json-file-operations-create",
+    "json-file-operations-delete": "file:../json-file-operations-delete",
+    "json-file-operations-read": "file:../json-file-operations-read",
+    "json-file-operations-update": "file:../json-file-operations-update"
+  },
+  "license": "MIT",
+  "author": "KeshavSoft"
+}
